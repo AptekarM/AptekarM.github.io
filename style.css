@@ -1,0 +1,110 @@
+:root {
+  --screen: #F1E7DD;
+  --paper: #F8F0E6;
+  --ink: #3B2F27;
+  --ink-secondary: #5A4B3F;
+  --accent: #8C5730;
+  --pencil: #B3362A;
+  --tape: rgba(232, 214, 170, 0.75);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--screen);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 40px 36px 48px;
+  background: var(--paper);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(59, 47, 39, 0.12);
+  position: relative;
+}
+
+main::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 120px;
+  height: 26px;
+  margin-left: -60px;
+  background: var(--tape);
+  transform: rotate(-3deg);
+}
+
+.brand {
+  margin: 0;
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: 0.5px;
+}
+
+.brand span { color: var(--accent); }
+
+.tagline {
+  margin: 0 0 28px;
+  font-family: "Noteworthy", "Bradley Hand", "Segoe Print", cursive;
+  font-size: 20px;
+  color: var(--ink-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--pencil);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+h1 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 22px;
+  margin: 32px 0 8px;
+}
+
+h3 { font-size: 17px; margin: 24px 0 4px; }
+
+p, li { color: var(--ink); }
+
+.updated { color: var(--ink-secondary); margin-top: 0; }
+
+a { color: var(--accent); }
+
+nav {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(59, 47, 39, 0.15);
+  color: var(--ink-secondary);
+  font-size: 15px;
+}
+
+nav a { margin-right: 16px; }
+
+@media (max-width: 760px) {
+  main { margin: 24px 12px; padding: 32px 20px 36px; }
+  h1 { font-size: 27px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --screen: #241E1A;
+    --paper: #2E2621;
+    --ink: #F1E7DD;
+    --ink-secondary: #CDBFB1;
+    --accent: #E0A877;
+    --pencil: #E0786B;
+    --tape: rgba(150, 132, 95, 0.6);
+  }
+}
